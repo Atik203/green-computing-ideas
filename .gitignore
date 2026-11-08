@@ -9,8 +9,6 @@
 *.log
 
 # Local environment and secrets
-.env
-.env.*
 *.key
 *.pem
 id_rsa*
@@ -19,3 +17,5 @@ id_rsa*
 **/queue/
 **/__pycache__/
 **/.ipynb_checkpoints/
+config.bat
+node_modules
